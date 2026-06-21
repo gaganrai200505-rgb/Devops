@@ -1,19 +1,30 @@
 # Devops
 Video links 
+
+
+program 1 
+
+https://drive.google.com/file/d/1jQJD4CHalL3fPb9C4BHm6LdPGtM2UlXv/view?usp=sharing
+
 program 2- 
-https://atmemys-my.sharepoint.com/:v:/g/personal/janhavinandish_cg_atme_edu_in/EU5jrOSZaWdFqTxhp1MG7XoBHdQaggky7HJmrq_G21ZwZA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=625NWB
+
+https://drive.google.com/file/d/1XchuiUSClCFKFPTAXL61MCgrV_A0feOQ/view?usp=sharing
+
 
 program 3 - 
 
-https://atmemys-my.sharepoint.com/:v:/g/personal/janhavinandish_cg_atme_edu_in/EW9hSaa2TKNOkKNBWLjpm2IBG86uabOK5vreXBbvli2BMA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NKvy6V
+https://drive.google.com/file/d/1OG-DE2W7zOHKyjADXuwnC7SL_dtbWOqh/view?usp=sharing
+
+
 
 prog 4 -
 
-https://atmemys-my.sharepoint.com/:v:/g/personal/janhavinandish_cg_atme_edu_in/ETlrbKzm2XpGkfAlS7ZN21ABsZPa1KwApP-WZRVQj53CCw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dUIW2N
+https://drive.google.com/file/d/1aCVpYRRDMlyIO-rieFsYHbTxIcrA1hlO/view?usp=sharing
 
 prog 6
 
-https://atmemys-my.sharepoint.com/:v:/g/personal/janhavinandish_cg_atme_edu_in/Ef9AsvrvYmhIoVESSguv4UcBXr1yOK_mg-Z46giMuTElKQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cluadv
+https://drive.google.com/file/d/1vhRR4pwfTokWG1Hza9pHbvab2bpQ3WBK/view?usp=sharing
+
 
 
 program 7 
